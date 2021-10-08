@@ -6,7 +6,7 @@
 * **Yan Pietro Barcellos Galli - 160149207**
 * **João Pedro Queiroz Rodrigues - 170121348**
 
-## Projeto: Dashboard do Admin
+## Projeto: Resolver [issue #129 Dashboard do Admin](https://github.com/EngSwCIC/Reserva-de-Salas/issues/129)
 
 ### Quem fez o papel de Scrum Master?
 
