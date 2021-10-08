@@ -14,7 +14,7 @@ Sérgio
 
 ### Quem fez o papel de Product Owner?
 
-[TODO: Responder]
+Yan Galli
 
 ### Quais funcionalidades serão desenvolvidas?
 
@@ -27,7 +27,12 @@ Uma dashboard pro administrador que mostre:
 
 ### Quais as regras de negócio para cada funcionalidade?
 
-[TODO: Responder]
+
+**Quantidade de pedidos pendentes**
+        Então eu devo ver uma tabela com todas as salas e horários reservados:
+        E quando clicar na sala reservada se direcionar para o link de horários da sala
+        E quando eu clicar no usuário ser direcionado para o link do perfil do usuário
+        E quando eu clicar em editar, poder aceitar ou recusar a reserva..
 
 ### Quem ficou responsável por cada funcionalidade?
 * Contagem de usuários: Yan Galli
