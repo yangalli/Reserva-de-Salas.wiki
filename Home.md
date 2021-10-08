@@ -1,3 +1,5 @@
+# Equipe 6   Dashboard do Admin
+
 * **Sérgio Alonso da Costa Júnior - 190116889**
 * **Davi Matheus Garcia Pedroza - 160070040**
 * **Ana Beatriz Santos Pontes - 180012428**
